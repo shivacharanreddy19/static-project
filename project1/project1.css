@@ -1,0 +1,161 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Georgia', serif;
+}
+
+nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 60px;
+  position: absolute;
+  z-index: 2;
+}
+/* ...existing code... */
+.nav-flexbox {
+  display: flex;
+  align-items: center;
+  background: rgba(37, 37, 37, 0.4); /* Transparent background */
+  padding: 10px 30px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+/* ...existing code... */
+
+.logo {
+  font-size: 2rem;
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+#main-title {
+  opacity: 0;
+  transform: translateY(-30px);
+  transition: opacity 1s, transform 1s;
+  background: linear-gradient(90deg, #ff6a00, #ffd800, #21d4fd, #b721ff, #ff0066);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+nav ul {
+  display:flex;
+  flex-wrap:wrap;
+  list-style:none;
+  padding:0;
+  margin:0;
+  overflow:visible;
+  gap:20px;
+}
+
+nav ul li {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-right: 80px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: 2px;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffc107;
+}
+
+header {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('https://vignanits.ac.in/wp-content/uploads/2020/07/IMG-20200713-WA0016.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+}
+
+header .overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(37,37,37,0.40);
+  z-index: 1;
+}
+
+.header-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  margin-left: 80px;
+  color: #fff;
+}
+
+.header-content h2 {
+  font-size: 2.6rem;
+  font-weight: 400;
+  margin-bottom: 0.5em;
+}
+
+.header-content h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+  letter-spacing: 2px;
+}
+
+.header-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2em;
+}
+
+.header-content button {
+  padding: 13px 35px;
+  font-size: 1.1rem;
+  background: #fff;
+  color: #333;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+}
+
+.header-content button:hover {
+  background: #ffc107;
+  color: #222;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .header-content {
+    margin-left: 30px;
+    max-width: 95vw;
+  }
+  header .header-content h1 {
+    font-size: 2.5rem;
+  }
+  header .header-content h2 {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    padding: 20px 15px;
+  }
+  nav ul {
+    gap: 15px;
+  }
+  .header-content {
+    margin-left: 10px;
+  }
+}
